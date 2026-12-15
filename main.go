@@ -49,7 +49,7 @@ import (
 	//+kubebuilder:scaffold:imports
 )
 
-const useragent = "google-pso-tool/gke-autoneg-controller/2.1.3"
+const useragent = "google-pso-tool/gke-autoneg-controller/2.1.4"
 
 var (
 	scheme    = runtime.NewScheme()
