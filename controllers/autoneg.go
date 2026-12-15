@@ -662,7 +662,7 @@ func validateConfig(config AutonegConfig) error {
 					}
 				}
 				if !hasDryRun && len(cfg.CustomMetrics) > 2 {
-					return fmt.Errorf("too many custom_metrics for backend %q must be at most 2, but was %q; see https://docs.cloud.google.com/load-balancing/docs/https/applb-custom-metrics#metrics-limits-requirements for details", cfg.Name, len(cfg.CustomMetrics))
+					return fmt.Errorf("too many custom_metrics for backend %q must be at most 2, but was %d; see https://docs.cloud.google.com/load-balancing/docs/https/applb-custom-metrics#metrics-limits-requirements for details", cfg.Name, len(cfg.CustomMetrics))
 				}
 			}
 
