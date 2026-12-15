@@ -41,7 +41,7 @@ func TestLongServiceNameGeneration(t *testing.T) {
 		t.Errorf("serviceName = %q, expect %q", serviceName, expectedServiceName)
 	}
 	if len(serviceName) != 63 {
-		t.Errorf("max service name length should be 63 but is %q", len(serviceName))
+		t.Errorf("max service name length should be 63 but is %d", len(serviceName))
 	}
 }
 
@@ -89,7 +89,7 @@ func TestLongServiceGenerationWithoutHash(t *testing.T) {
 		t.Errorf("serviceName = %q, expect %q", serviceName, expectedServiceName)
 	}
 	if len(serviceName) != 63 {
-		t.Errorf("max service name length should be 63 but is %q", len(serviceName))
+		t.Errorf("max service name length should be 63 but is %d", len(serviceName))
 	}
 }
 
@@ -101,7 +101,7 @@ func TestLongServiceGenerationWithMultipleHashes(t *testing.T) {
 		t.Errorf("serviceName = %q, expect %q", serviceName, expectedServiceName)
 	}
 	if len(serviceName) != 63 {
-		t.Errorf("max service name length should be 63 but is %q", len(serviceName))
+		t.Errorf("max service name length should be 63 but is %d", len(serviceName))
 	}
 }
 
