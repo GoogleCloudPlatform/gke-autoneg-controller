@@ -189,7 +189,7 @@ spec:
             - --namespaces=autoneg-system
           command:
             - /manager
-          image: ghcr.io/googlecloudplatform/gke-autoneg-controller/gke-autoneg-controller:v2.1.5
+          image: ghcr.io/googlecloudplatform/gke-autoneg-controller/gke-autoneg-controller:v2.1.6
           livenessProbe:
             httpGet:
               path: /healthz

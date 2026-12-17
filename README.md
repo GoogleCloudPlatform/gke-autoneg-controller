@@ -226,7 +226,7 @@ module "autoneg" {
 resource "helm_release" "autoneg" {
   name       = "autoneg"
   chart      = "autoneg-controller-manager"
-  version    = "1.0.12"
+  version    = "1.0.13"
   repository = "https://googlecloudplatform.github.io/gke-autoneg-controller/"
   namespace  = "autoneg-system"
 
