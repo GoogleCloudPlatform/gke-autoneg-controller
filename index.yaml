@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   autoneg-controller-manager:
   - apiVersion: v2
+    appVersion: 2.1.5
+    created: "2026-12-17T09:16:23.306362513Z"
+    description: 'A Helm chart for autoneg-controller-manager. '
+    digest: 785d7e1689fd27878e4fae8edb3cb2983395d91cf64c0c3eb3e8e3a750392100
+    name: autoneg-controller-manager
+    type: application
+    urls:
+    - https://github.com/GoogleCloudPlatform/gke-autoneg-controller/releases/download/autoneg-controller-manager-1.0.12/autoneg-controller-manager-1.0.12.tgz
+    version: 1.0.12
+  - apiVersion: v2
     appVersion: 2.1.4
     created: "2026-12-15T09:21:06.631916056Z"
     description: 'A Helm chart for autoneg-controller-manager. '
@@ -121,4 +131,4 @@ entries:
     urls:
     - https://github.com/GoogleCloudPlatform/gke-autoneg-controller/releases/download/autoneg-controller-manager-0.1.0/autoneg-controller-manager-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-15T09:21:06.631943037Z"
+generated: "2026-12-17T09:16:23.306460899Z"
